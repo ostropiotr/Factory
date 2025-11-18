@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test_FactoryMethod_3" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-11-18T18:56:35.168Z" hostname="DESKTOP-A6DB73K" time="0.048">
+  <properties/>
+  <testcase name="ShovelToken_has_durability()" classname="Test_FactoryMethod_3" time="0.019"/>
+  <testcase name="factory_can_create_empty_token()" classname="Test_FactoryMethod_3" time="0.002"/>
+  <testcase name="FoodToken_has_amount()" classname="Test_FactoryMethod_3" time="0.002"/>
+  <testcase name="factory_can_create_gold_token()" classname="Test_FactoryMethod_3" time="0.004"/>
+  <testcase name="class_Token_is_abstract()" classname="Test_FactoryMethod_3" time="0.002"/>
+  <testcase name="factory_can_create_food_token()" classname="Test_FactoryMethod_3" time="0.002"/>
+  <testcase name="factory_can_create_shovel_token()" classname="Test_FactoryMethod_3" time="0.002"/>
+  <testcase name="GoldToken_has_amount()" classname="Test_FactoryMethod_3" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
